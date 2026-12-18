@@ -15,11 +15,11 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: 'SASON — The Table as Archive | Pangrati, Athens',
   description:
-    'A new restaurant in Athens by Ralph Sason. Rooted in Istanbul, shaped by Anatolia, Mesopotamia and the Mediterranean. Opening December 2026 in Pangrati.',
+    'A new restaurant in Athens by Ralph Sason. Rooted in Istanbul, shaped by Anatolia, Mesopotamia and the Mediterranean. Nikandrou 3, Athens 11635.',
   openGraph: {
     title: 'SASON — The Table as Archive',
     description:
-      'A product-driven restaurant in Pangrati, Athens, built around memory, seasonality and the shared rituals of the table. Opening December 2026.',
+      'A product-driven restaurant in Pangrati, Athens, built around memory, seasonality and the shared rituals of the table. Nikandrou 3, Athens 11635.',
     type: 'website',
   },
 }

@@ -62,7 +62,7 @@ export default function Page() {
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-16 md:px-10 md:pb-24">
           <Reveal>
             <p className="mb-6 text-xs uppercase tracking-[0.45em] text-background/80">
-              Pangrati, Athens — Opening December 2026
+              Pangrati, Athens
             </p>
           </Reveal>
           <Reveal delay={120}>
@@ -539,7 +539,7 @@ export default function Page() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="font-serif text-4xl leading-[1.05] tracking-tight md:text-6xl">
-              Opening soon in Athens
+              Visit us in Athens
             </h2>
           </Reveal>
           <Reveal delay={140}>
@@ -549,7 +549,7 @@ export default function Page() {
             </p>
           </Reveal>
           <Reveal delay={180}>
-            <div className="mt-14 grid gap-px overflow-hidden border border-border bg-border md:grid-cols-3">
+            <div className="mt-14 grid gap-px overflow-hidden border border-border bg-border md:grid-cols-2 lg:grid-cols-4">
               <div className="bg-background p-10">
                 <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
                   Address
@@ -558,11 +558,21 @@ export default function Page() {
                   SASON
                 </p>
                 <p className="mt-2 text-base text-muted-foreground">
-                  Pangrati, Athens
+                  Nikandrou 3
+                  <br />
+                  Athens 11635
                 </p>
-                <p className="mt-6 text-xs uppercase tracking-[0.2em] text-muted-foreground">
-                  Opening December 2026
+              </div>
+              <div className="bg-background p-10">
+                <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
+                  Telephone
                 </p>
+                <a
+                  href="tel:+302107248835"
+                  className="mt-6 block font-serif text-2xl tracking-tight transition-opacity hover:opacity-60"
+                >
+                  +30 21 0724 8835
+                </a>
               </div>
               <div className="bg-background p-10">
                 <p className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
@@ -602,8 +612,13 @@ export default function Page() {
             The Table as Archive
           </p>
           <div className="flex flex-col items-center gap-3 text-xs uppercase tracking-[0.3em] text-primary-foreground/70">
-            <span>Pangrati, Athens</span>
-            <span>Opening December 2026</span>
+            <span>Nikandrou 3, Athens 11635</span>
+            <a
+              href="tel:+302107248835"
+              className="transition-opacity hover:opacity-60"
+            >
+              +30 21 0724 8835
+            </a>
             <a
               href="https://instagram.com/sason_athens"
               target="_blank"
